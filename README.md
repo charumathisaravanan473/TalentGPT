@@ -1,4 +1,4 @@
-# 🎯 JobIQ — AI Job Application Intelligence System
+# 🎯 TalentGPT — AI Job Application Intelligence System
 
 A real-world multi-agent AI tool that analyzes your resume against a job
 description, researches the company, and coaches you for the interview —
